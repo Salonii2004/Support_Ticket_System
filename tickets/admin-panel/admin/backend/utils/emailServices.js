@@ -4,8 +4,8 @@ const nodemailer = require('nodemailer');
 const transporter = nodemailer.createTransport({
     service: 'gmail',
     auth: {
-        user: "gungunpatel789@gmail.com",
-    pass: "uxxy xejf jony wwrd" // Your Gmail password or App Password
+        user: ,
+    pass: // Your Gmail password or App Password
     }
 });
 
@@ -13,7 +13,7 @@ const transporter = nodemailer.createTransport({
 const sendStatusUpdateEmail = async (ticket, newStatus) => {
     try {
         const mailOptions = {
-            from: 'piyushpatel060102@gmail.com',
+            from: '',
             to: ticket.email,
             subject: `Ticket Status Update - ${ticket.ticketId}`,
             html: `
